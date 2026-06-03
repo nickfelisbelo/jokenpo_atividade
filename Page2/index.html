@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedra Papel Tesoura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="modoJogo">
+        <h2>Modo de Jogo</h2>
+        <div class="cards">
+            <a href="../Page1/index.html"><div class="card">Normal</div></a>
+            <div class="card">Escuro</div>
+        </div>
+    </div>
+    <header class="introducao">
+        <img src="../images/logogame.png" alt="Logo">
+        <button class="regras-button" onclick="mostrarRegras()">Regras</button>
+        <div class="placar">
+            <h2>Pontos</h2>
+            <p class="pontuacao">0</p>
+        </div>
+    </header>
+    <main class="jogo">
+        <button class="opcao" onclick="gerar(this)">
+            <img src="../images/backcard.png" alt="Carta">
+        </button>
+        <button class="opcao" onclick="gerar(this)">
+            <img src="../images/backcard.png" alt="Carta">
+        </button>
+        <button class="opcao" onclick="gerar(this)">
+            <img src="../images/backcard.png" alt="Carta">
+        </button>
+    </main>
+    <div class="gameplay">
+        <div class="display">
+            <h2>Você</h2>
+            <p class="test"></p>
+        </div>
+        <div class="fim">
+            <p class="result"></p>
+            <button class="playAgain" onclick="reset()">
+                Jogar Novamente
+            </button>
+        </div>
+        <div class="display">
+            <h2>Computador</h2>
+            <p class="test1"></p>
+        </div>
+    </div>
+    <div class="regras">
+        <div class="regras-titulo">
+            <h1>Regras</h1>
+            <button onclick="fecharRegras()">
+                X
+            </button>
+        </div>
+        <img src="../images/regras.jpg" alt="Regras">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

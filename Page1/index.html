@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pedra papel e tesoura</title>
+</head>
+
+<body>
+    <div class="modoJogo">
+        <h2>Modo de Jogo</h2>
+        <div class="cards">
+            <div class="card">Normal</div>
+            <a href="../Page2/index.html"><div class="card">Escuro</div></a>
+        </div>
+    </div>
+    <header class="introducao">
+        <img src="../images/logogame.png" alt="logo">
+
+        <button class="regras-button" onclick="mostrarRegras()">Regras</button>
+        <div class="placar">
+            <h2 class="score">Pontos</h2>
+            <p class="pontuacao">0</p>
+        </div>
+    </header>
+    <main class="jogo">
+        <!--Papel-->
+        <div class="conteiner conteiner-papel" onclick="jogar(papel)">
+            <button value="papel" class="papel opcao"><img src="../images/icon-paper.svg" alt="papel">
+            </button>
+        </div>
+        <!--Tesoura-->
+        <div class="conteiner conteiner-tesoura" onclick="jogar(tesoura)">
+            <button value="tesoura" class="tesoura opcao"><img src="../images/icon-scissors.svg" alt="tesoura"></button>
+        </div>
+        <!--Pedra-->
+        <div class="conteiner conteiner-pedra" onclick="jogar(pedra)">
+            <button value="pedra" class="pedra opcao"><img src="../images/icon-rock.svg" alt="pedra"></button>
+        </div>
+    </main>
+    <!--Regras-->
+    <div id="regra" class="regras">
+        <div class="regras-titulo">
+            <h1>Regras</h1>
+            <button onclick="fecharRegras()"><img src="../images/icon-close.svg" alt="fechar"></button>
+        </div>
+        <img src="../images/regras.jpg" class="centralizar" alt="regras">
+    </div>
+    <!--Gameplay-->
+    <div class="gameplay">
+        <div class="player display">
+            <h2 class="persona">Você Escolheu</h2>
+            <p class="test"></p>
+        </div>
+        <div class="fim">
+            <p class="result"></p>
+            <button class="playAgain" onclick="reset()">Jogar Novamente</button>
+        </div>
+        <div class="house display">
+            <h2 class="persona">O Computador Escolheu</h2>
+            <p class="test1"></p>
+        </div>
+    </div>
+    <footer></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,350 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Courier New', Courier, monospace;
+}
+
+body{
+    background:#fff;
+    min-height:100vh;
+}
+
+/* HEADER */
+
+.introducao{
+    margin:40px auto 0;
+    width:90%;
+    max-width:1000px;
+    height:180px;
+
+    border:2px solid #000;
+    border-radius:15px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.introducao img{
+    width:250px;
+    padding:20px;
+}
+
+.placar{
+    width:180px;
+    height:130px;
+
+    margin-right:20px;
+
+    background:#000;
+    border-radius:10px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.placar h2{
+    color:#fff;
+}
+
+.pontuacao{
+    color:#fff;
+    font-size:48px;
+    font-weight:bold;
+}
+
+/* BOTÃO REGRAS */
+
+.regras-button{
+    width:140px;
+    height:50px;
+
+    border:2px solid #000;
+    border-radius:10px;
+
+    background:white;
+
+    font-size:16px;
+    font-weight:bold;
+
+    transition:.2s;
+}
+
+.regras-button:hover{
+    cursor:pointer;
+    background:#000;
+    color:white;
+}
+
+/* JOGO */
+.jogo{
+    margin:60px auto;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.opcao{
+    width:300px;
+    height:450px;
+    background:none;
+    border:none;
+    cursor:pointer;
+    transition:
+        transform .8s,
+        margin-top .2s,
+        box-shadow .2s;
+    transform-style:preserve-3d;
+}
+
+.opcao img{
+    border: solid 4px ;
+    border-radius: 8px;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.opcao:hover{
+    margin-top:-10px;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+.virada{
+    transform:rotateY(180deg);
+}
+
+.revelada img{
+    width:100%;
+    border: solid;
+    height:100%;
+    display:block;
+    margin:auto;
+}
+
+.opcao:hover{
+    margin-top:-10px;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+
+/* GAMEPLAY */
+
+.gameplay{
+    display:none;
+
+    width:90%;
+    max-width:1000px;
+
+    margin:50px auto;
+
+    justify-content:space-between;
+    align-items:center;
+
+    gap:40px;
+}
+
+.display{
+    flex:1;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.display h2{
+    margin-bottom:20px;
+
+    color:#000;
+    font-size:22px;
+}
+
+.test,
+.test1{
+    font-size:32px;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+
+.fim{
+    display:none;
+
+    flex-direction:column;
+    align-items:center;
+
+    gap:20px;
+}
+
+.result{
+    font-size:42px;
+    font-weight:bold;
+    text-align:center;
+}
+
+.playAgain{
+    width:250px;
+    height:55px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#000;
+    color:white;
+
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.playAgain:hover{
+    transform:scale(1.05);
+}
+
+/* MODAL REGRAS */
+
+.regras{
+    display:none;
+    flex-direction:column;
+    align-items:center;
+
+    position:fixed;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    width:350px;
+
+    padding:30px;
+
+    background:white;
+
+    border-radius:15px;
+
+    z-index:100;
+
+    box-shadow:
+    0 0 0 3000px rgba(0,0,0,.65);
+}
+
+.regras img{
+    width:100%;
+}
+
+.regras-titulo{
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.regras-titulo button{
+    border:none;
+    background:none;
+
+    font-size:22px;
+
+    cursor:pointer;
+}
+
+/* MODO DE JOGO */
+
+.modoJogo{
+    margin-top:20px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.cards{
+    margin-top:10px;
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    width:300px;
+    padding:12px;
+    text-align:center;
+    background:#000;
+    color:white;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.card:hover{
+    background:white;
+    color:black;
+    border:2px solid black;
+    cursor:pointer;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes opacidade{
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes luzDeFundo{
+    0%{
+        box-shadow:0 0 10px rgba(0,0,0,.3);
+    }
+
+    50%{
+        box-shadow:0 0 35px rgba(0,0,0,.7);
+    }
+
+    100%{
+        box-shadow:0 0 10px rgba(0,0,0,.3);
+    }
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .introducao{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+        gap:20px;
+    }
+
+    .gameplay{
+        flex-direction:column;
+    }
+
+    .result{
+        font-size:32px;
+    }
+
+    .opcao{
+        width:180px;
+        height:260px;
+    }
+}

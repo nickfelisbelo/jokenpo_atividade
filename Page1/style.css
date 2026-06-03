@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+    background: #000;
+}
+
+.introducao{
+    margin-top: 40px;
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    border: solid 2px #fff;
+    height: 200px;
+}
+
+.introducao img{
+    padding: 20px;
+    width: 30%;
+    min-height: 150px;
+}
+
+.placar{
+    background-color: #fff;
+    font-family: sans-serif;
+    width: 200px;
+    height: 150px;
+    margin-right: 20px;
+    border-radius: 10px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.score{
+    color: #121212;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.pontuacao{
+    font-size: 50px;
+    font-weight: bold;
+    color: #212121
+}
+
+/* Main */
+
+.jogo{
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    justify-content: center;
+    display: flex;
+    gap: 87px;
+    margin-top: 50px;
+    width: 100%;
+    max-width: 600px;
+    height: 30%;
+}
+
+.jogo img{
+    width: 200px;
+}
+
+.opcao{
+    background-color: #fff;
+    border-radius: 8px;
+    border: 2px solid;
+    width: 396px;
+    height: 595px;
+    animation: opacidade 2s linear;
+    animation: rotatey 1s linear;
+}
+
+.opcao:hover{
+    cursor: pointer;
+}
+
+.test
+.test1{
+    border-radius: 50%;
+}
+
+.regras{
+    width: 300px;
+    height: 400px;
+    background-color: #fff;
+    margin-left: auto;
+    margin-right: auto;
+    position: absolute;
+    left: calc(50% - 235px);
+    top: 200px;
+    align-items: center;
+    border-radius: 10px;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    box-shadow: 0px 0px 0px 3000px rgba(0, 0, 0, 0.6);
+    z-index: 2;
+}
+
+.centralizar{
+    align-self: center;
+}
+
+.regras-titulo{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding-bottom: 40px;
+}
+
+.regras-titulo button{
+    border: none;
+    background-color: transparent;
+}
+
+.regras-button{
+    left: 50%;
+    transform: translate(-50%);
+    height: 50px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    font-size: 15px;
+    color: #fff;
+    transition: linear 0.2s;
+}
+
+.regras-button:hover{
+    background-color: #fff;
+    color: #182243;
+}
+
+/* GamePlay */
+
+.gameplay{
+    display: none;
+    width: 100%;
+    max-width: 600px;
+    justify-content: space-evenly;
+    margin-left: 350px;
+    margin-right: auto;
+    gap: 50px;
+    margin-top: 50px;
+    z-index: -1;
+}
+
+.display{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+}
+
+.display h2{
+    font-family: sans-serif;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-size: 20px;
+    color: #fff;
+    width: 200px;
+    height: 30px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.playAgain{
+    width: 250px;
+    height: 50px;
+    border-radius: 10px;
+    color: #000;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 15px;
+    border: none;
+}
+
+.result{
+    font-size: 45px;
+    font-family: sans-serif;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.fim{
+    margin: 20px;
+    display: none;
+    animation: opacidade 2s linear;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+@keyframes opacidade{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+@keyframes rotatez{
+    from{
+        transform: rotateZ(0deg);
+    }
+    to{
+        transform: rotateZ(360deg);
+    }
+}
+
+/* Adicionando */
+
+.card{
+    background-color: #000;
+    color: #fff;
+    font-size: 20px;
+    padding: 10px;
+    border: solid white 1px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.2s linear;
+}
+
+.modoJogo{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modoJogo h2{
+    color: #fff;
+}
+
+.cards{
+    margin-top: 10px;
+    display: flex;
+    gap: 20px;
+}
+
+.card:hover{
+    cursor: pointer;
+    background-color: #fff;
+    color: #000;
+    font-size: 20px;
+    padding: 10px;
+    border: solid white 1px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+footer{
+    height: 30px;
+}
